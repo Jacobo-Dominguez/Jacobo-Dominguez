@@ -31,12 +31,14 @@
 
 | Proyecto | Descripción | Enlace |
 |-----------|--------------|--------|
-| 💼 **Jacobo-DAM** | Repositorio con todos los proyectos del 1º y 2º curso del Grado de FP de Desarrollo de Aplicaciones Multiplataforma (DAM). | [Ver repositorio →](https://github.com/Jacobo-Dominguez/Jacobo-DAM) |
+| 🎮 **GameBacklog** | Proeycto TFG sobre Backlog de juegos en Dart. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/GameBacklog) |
 | 🎵 **ProyectoWeb-Obsidian-Music** | Plataforma web musical para explorar artistas y escuchar canciones. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/ProyectoWeb_Obsidian) |
+| 🏫👶🏻 **ProyectoLalala** | App de juegos para escuela infantil. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/ProyectoLalala) |
 | 🎮 **AppBDD** | App simulando steam con base de datos MySQL. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/AppBBDD) |
 | 🗒️ **BlogPersonal** | Web simulando un blog personal en PHP. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/BlogPersonal_PHP) [Repositorio con commits →](https://github.com/Jacobo-Dominguez/Jacobo-DAM/tree/main/Optativa%20(PHP)/BlogPersonal) |
-| 🗒️ **Gymforthemoment** | App de gestion de un gimnasio en Python. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/GestionGym_JacoboDominguez) [Repositorio con commits →](https://github.com/Jacobo-Dominguez/Jacobo-DAM/tree/main/Sistema%20de%20Gestion%20(Python)/Gymforthemoment) |
-| 🏫👶🏻 **ProyectoLalala** | App de juegos para escuela infantil. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/ProyectoLalala) |
+| 🗒️ **Gymforthemoment** | App de gestion de un gimnasio en Python. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/GestionGym_JacoboDominguez) [Repositorio con commits →](https://github.com/Jacobo-Dominguez/Jacobo-DAM/tree/main/Sistema%20de%20Gestion%20(Python)/Gymforthemoment)
+| 💼 **Jacobo-DAM** | Repositorio con todos los proyectos del 1º y 2º curso del Grado de FP de Desarrollo de Aplicaciones Multiplataforma (DAM). | [Ver repositorio →](https://github.com/Jacobo-Dominguez/Jacobo-DAM) |
+
 
 
 ---
