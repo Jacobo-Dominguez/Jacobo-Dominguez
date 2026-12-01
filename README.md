@@ -1,9 +1,9 @@
 # 👋 ¡Hola! Soy Jacobo Domínguez
 
-🎓 Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)**  
-🎓 Estudiante de **Ingeniería Informatica**  
+🎓 Técnico Superior de **Desarrollo de Aplicaciones Multiplataforma (DAM)**  
+🎓 Estudiante de **Ingeniería Informática**  
 💻 Apasionado por la programación, el desarrollo multiplataforma y la tecnología.  
-🚀 Actualmente curso **2º DAM** y trabajo en varios proyectos que recopilo en mis repositorios.
+🚀 Actualmente curso **2º DAW** y trabajo en varios proyectos que recopilo en mis repositorios.
 
 ---
 ## 💻 Tecnologías y Herramientas
@@ -39,11 +39,11 @@
 
 | Proyecto | Descripción | Enlace |
 |-----------|--------------|--------|
-| 🎮 **GameBacklog** | Proeycto TFG sobre Backlog de juegos en Dart. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/GameBacklog) |
+| 🎮 **GameBacklog** | Proyecto  TFG sobre Backlog de juegos en Dart. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/GameBacklog) |
 | 🎵 **ProyectoWeb-Obsidian-Music** | Plataforma web musical para explorar artistas y escuchar canciones. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/ProyectoWeb_Obsidian) |
 | 🏫👶🏻 **ProyectoLalala** | App de juegos para escuela infantil. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/ProyectoLalala) |
 | 🗒️ **BlogPersonal** | Web simulando un blog personal en PHP. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/BlogPersonal_PHP) [Repositorio con commits →](https://github.com/Jacobo-Dominguez/Jacobo-DAM/tree/main/Optativa%20(PHP)/BlogPersonal) |
-| 🗒️ **Gymforthemoment** | App de gestion de un gimnasio en Python. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/GestionGym_JacoboDominguez) [Repositorio con commits →](https://github.com/Jacobo-Dominguez/Jacobo-DAM/tree/main/Sistema%20de%20Gestion%20(Python)/Gymforthemoment)
+| 🗒️ **Gymforthemoment** | App de gestión de un gimnasio en Python. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/GestionGym_JacoboDominguez) [Repositorio con commits →](https://github.com/Jacobo-Dominguez/Jacobo-DAM/tree/main/Sistema%20de%20Gestion%20(Python)/Gymforthemoment)
 | 💼 **Jacobo-DAM** | Repositorio con todos los proyectos del 1º y 2º curso del Grado de FP de Desarrollo de Aplicaciones Multiplataforma (DAM). | [Ver repositorio →](https://github.com/Jacobo-Dominguez/Jacobo-DAM) |
 | 💼 **Jacobo-DAW** | Repositorio con todos los proyectos del 2º curso del Grado de FP de Desarrollo de Aplicaciones Web (DAW). | [Ver repositorio →](https://github.com/Jacobo-Dominguez/Jacobo-DAW) |
 
