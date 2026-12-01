@@ -8,21 +8,29 @@
 ---
 ## 💻 Tecnologías y Herramientas
 
-- Lenguajes: Java, Pyhon, PHP, JavaScript, SQL, C#
-- Frameworks: JavaFX, Bootstrap
-- Bases de datos: MySQL, Firestore
-- Otros: Git, GitHub, Visual Studio Code, IntelliJ IDEA
+- Lenguajes: Java, Python, PHP, JavaScript, SQL, C#, HTML5, CSS3
+- Frameworks: Laravel, Bootstrap, Hibernate, Node.js, Vue.js, JavaFX
+- Bases de datos: MySQL, Supabase, MariaDB
+- Despliegue y DevOps: Docker, Apache2, Git, GitHub
+- Entorno de Desarrollo: Visual Studio Code, IntelliJ IDEA, PyCharm
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="45" height="45" alt="PHP"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="45" height="45" alt="Firestore"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45" alt="Visual Studio Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="45" height="45" alt="Visual Studio"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="45" height="45" alt="IntelliJ IDEA"/>
+<p align="center">  
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original-wordmark.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original-wordmark.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original-wordmark.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" />    
 </p>
 
 ---
@@ -38,6 +46,7 @@
 | 🗒️ **BlogPersonal** | Web simulando un blog personal en PHP. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/BlogPersonal_PHP) [Repositorio con commits →](https://github.com/Jacobo-Dominguez/Jacobo-DAM/tree/main/Optativa%20(PHP)/BlogPersonal) |
 | 🗒️ **Gymforthemoment** | App de gestion de un gimnasio en Python. | [Ver repositorio →](https://github.com/Jacobo-Dominguez/GestionGym_JacoboDominguez) [Repositorio con commits →](https://github.com/Jacobo-Dominguez/Jacobo-DAM/tree/main/Sistema%20de%20Gestion%20(Python)/Gymforthemoment)
 | 💼 **Jacobo-DAM** | Repositorio con todos los proyectos del 1º y 2º curso del Grado de FP de Desarrollo de Aplicaciones Multiplataforma (DAM). | [Ver repositorio →](https://github.com/Jacobo-Dominguez/Jacobo-DAM) |
+| 💼 **Jacobo-DAW** | Repositorio con todos los proyectos del 2º curso del Grado de FP de Desarrollo de Aplicaciones Web (DAW). | [Ver repositorio →](https://github.com/Jacobo-Dominguez/Jacobo-DAW) |
 
 
 
